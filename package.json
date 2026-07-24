@@ -1,0 +1,12 @@
+{
+  "name": "dvd-scout-backend",
+  "version": "1.0.0",
+  "description": "eBay AU active-listing pricing backend for DVD Scout",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
