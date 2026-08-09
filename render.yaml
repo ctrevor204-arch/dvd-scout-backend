@@ -10,3 +10,5 @@ services:
         sync: false
       - key: EBAY_CLIENT_SECRET
         sync: false
+      - key: SERPAPI_KEY
+        sync: false
